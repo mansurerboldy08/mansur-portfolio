@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тауар бағасын есептеу</title>
+<link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+<main>
+  <a class="back" href="portfolio.html">← Портфолио</a>
+  <header><h1>Тауар бағасын есептеу</h1></header>
+  <form id="form" class="card" novalidate>
+    <label>Тауар атауы<input id="name" autofocus><small>Мысалы, дәптер</small></label>
+    <label>Бір тауардың бағасы<input id="price" inputmode="decimal"><small>Бір тауардың бағасы, 0-ден үлкен</small></label>
+    <label>Саны<input id="quantity" inputmode="numeric"><small>Бүтін сан, кемінде 1</small></label>
+    <label>Жеңілдік пайызы<input id="discount" inputmode="decimal"><small>0-ден 100-ге дейін. Жеңілдік болмаса, 0 енгізіңіз</small></label>
+    <div class="buttons"><button type="submit">Есептеу</button><button type="button" id="clear" class="secondary">Тазалау</button></div>
+    <p id="status" role="status">Тауар деректерін енгізіп, «Есептеу» батырмасын басыңыз.</p>
+    <dl>
+      <div><dt>Тауар</dt><dd id="r-name">—</dd></div>
+      <div><dt>Жалпы сома</dt><dd id="r-sub">0.00</dd></div>
+      <div><dt>Жеңілдік сомасы</dt><dd id="r-disc">0.00</dd></div>
+      <div><dt>Төленетін сома</dt><dd id="r-final" class="final">0.00</dd></div>
+    </dl>
+  </form>
+</main>
+<script src="calculator.js"></script>
+</body>
+</html>

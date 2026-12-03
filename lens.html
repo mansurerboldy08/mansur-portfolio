@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lens Studio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="lens.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <nav class="nav container" aria-label="Main">
+        <a class="brand" href="#top">Lens<span>Studio</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="kk" type="button">ҚАЗ</button>
+          <button class="lang-btn" data-lang="ru" type="button">РУС</button>
+          <button class="lang-btn" data-lang="en" type="button">ENG</button>
+        </div>
+
+        <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero-art" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="hero-kicker" data-i18n="hero.kicker"></p>
+          <h1 class="hero-title">
+            <span data-i18n="hero.title1"></span>
+            <em data-i18n="hero.title2"></em>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead"></p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#gallery" data-i18n="hero.cta1"></a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.cta2"></a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>10+</strong><span data-i18n="hero.stat1"></span></div>
+            <div><strong>500+</strong><span data-i18n="hero.stat2"></span></div>
+            <div><strong>15</strong><span data-i18n="hero.stat3"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker" data-i18n="gallery.kicker"></p>
+            <h2 data-i18n="gallery.title"></h2>
+            <p class="section-sub" data-i18n="gallery.sub"></p>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid">
+            <figure class="gallery-item" data-img-key="portrait" tabindex="0" role="button" aria-label="Portrait">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=1400&auto=format&fit=crop" alt="" data-i18n-alt="gallery.items.portrait" loading="lazy" />
+              <figcaption><span data-i18n="gallery.items.portrait"></span><small data-i18n="gallery.items.portraitCat"></small></figcaption>
+            </figure>
+            <figure class="gallery-item" data-img-key="nature" tabindex="0" role="button" aria-label="Nature">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1400&auto=format&fit=crop" alt="" data-i18n-alt="gallery.items.nature" loading="lazy" />
+              <figcaption><span data-i18n="gallery.items.nature"></span><small data-i18n="gallery.items.natureCat"></small></figcaption>
+            </figure>
+            <figure class="gallery-item" data-img-key="events" tabindex="0" role="button" aria-label="Events">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1400&auto=format&fit=crop" alt="" data-i18n-alt="gallery.items.events" loading="lazy" />
+              <figcaption><span data-i18n="gallery.items.events"></span><small data-i18n="gallery.items.eventsCat"></small></figcaption>
+            </figure>
+            <figure class="gallery-item" data-img-key="street" tabindex="0" role="button" aria-label="Street">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1400&auto=format&fit=crop" alt="" data-i18n-alt="gallery.items.street" loading="lazy" />
+              <figcaption><span data-i18n="gallery.items.street"></span><small data-i18n="gallery.items.streetCat"></small></figcaption>
+            </figure>
+            <figure class="gallery-item" data-img-key="architecture" tabindex="0" role="button" aria-label="Architecture">
+              <img class="gallery-img" src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1400&auto=format&fit=crop" alt="" data-i18n-alt="gallery.items.architecture" loading="lazy" />
+              <figcaption><span data-i18n="gallery.items.architecture"></span><small data-i18n="gallery.items.architectureCat"></small></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section section-alt" id="services">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker" data-i18n="services.kicker"></p>
+            <h2 data-i18n="services.title"></h2>
+            <p class="section-sub" data-i18n="services.sub"></p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <h3 data-i18n="services.list.portrait.name"></h3>
+              <p data-i18n="services.list.portrait.desc"></p>
+            </article>
+            <article class="service-card">
+              <h3 data-i18n="services.list.nature.name"></h3>
+              <p data-i18n="services.list.nature.desc"></p>
+            </article>
+            <article class="service-card">
+              <h3 data-i18n="services.list.events.name"></h3>
+              <p data-i18n="services.list.events.desc"></p>
+            </article>
+            <article class="service-card">
+              <h3 data-i18n="services.list.street.name"></h3>
+              <p data-i18n="services.list.street.desc"></p>
+            </article>
+            <article class="service-card">
+              <h3 data-i18n="services.list.architecture.name"></h3>
+              <p data-i18n="services.list.architecture.desc"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="container contact-wrap">
+          <div class="contact-intro">
+            <p class="kicker" data-i18n="contact.kicker"></p>
+            <h2 data-i18n="contact.title"></h2>
+            <p data-i18n="contact.lead"></p>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="fullName" data-i18n="form.name"></label>
+                <input type="text" id="fullName" name="fullName" data-i18n-placeholder="form.namePh" autocomplete="name" />
+                <span class="error" data-error="fullName"></span>
+              </div>
+              <div class="field">
+                <label for="email" data-i18n="form.email"></label>
+                <input type="email" id="email" name="email" data-i18n-placeholder="form.emailPh" autocomplete="email" />
+                <span class="error" data-error="email"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone" data-i18n="form.phone"></label>
+                <input type="tel" id="phone" name="phone" data-i18n-placeholder="form.phonePh" autocomplete="tel" />
+                <span class="error" data-error="phone"></span>
+              </div>
+              <div class="field">
+                <label for="shootType" data-i18n="form.type"></label>
+                <select id="shootType" name="shootType">
+                  <option value="" data-i18n="form.typePlaceholder"></option>
+                  <option value="portrait" data-i18n="form.types.portrait"></option>
+                  <option value="nature" data-i18n="form.types.nature"></option>
+                  <option value="events" data-i18n="form.types.events"></option>
+                  <option value="street" data-i18n="form.types.street"></option>
+                  <option value="architecture" data-i18n="form.types.architecture"></option>
+                </select>
+                <span class="error" data-error="shootType"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="date" data-i18n="form.date"></label>
+                <input type="date" id="date" name="date" />
+                <span class="error" data-error="date"></span>
+              </div>
+              <div class="field"></div>
+            </div>
+
+            <div class="field">
+              <label for="message" data-i18n="form.message"></label>
+              <textarea id="message" name="message" rows="5" data-i18n-placeholder="form.messagePh"></textarea>
+              <span class="error" data-error="message"></span>
+            </div>
+
+            <button class="btn btn-solid btn-submit" type="submit" data-i18n="form.submit"></button>
+            <p class="form-success" id="formSuccess" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#top">Lens<span>Studio</span></a>
+        <p data-i18n="footer.tagline"></p>
+        <p class="footer-note" data-i18n="footer.rights"></p>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+      <div class="lightbox-body">
+        <img class="lightbox-art" id="lightboxImg" src="" alt="" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <script type="module" src="lens.js"></script>
+      <a href="portfolio.html" style="position:fixed;left:16px;bottom:16px;z-index:50;padding:10px 16px;border-radius:999px;background:#1b1b1b;color:#fff;font:500 13px sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)">← Портфолио</a>
+  </body>
+</html>
